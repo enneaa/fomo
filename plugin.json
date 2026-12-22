@@ -1,0 +1,29 @@
+{
+  "name": "fomo",
+  "author": "enneaa",
+  "version": "0.6.2",
+  "minAppVersion": "3.8.10",
+  "frontends": [
+    "desktop",
+    "desktop-window",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile"
+  ],
+  "settingsWindow": false,
+  "disabledInPublish": true,
+  "publish": false,
+  "displayName": {
+    "default": "Fomo",
+    "zh-CN": "浮墨"
+  },
+  "description": {
+    "default": "Quickly append notes to your floating-notes document: opens it, creates today's yyyy-MM-dd heading and an unordered list, and lets you write the note in an embedded SiYuan editor.",
+    "zh-CN": "快速向「浮墨」文档追加记录：打开文档，创建当天的 yyyy-MM-dd 标题与无序列表，并在内嵌的思源编辑器中书写记录。"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.md"
+  },
+  "url": "https://github.com/enneaa/fomo"
+}
